@@ -33,6 +33,10 @@ export const idols: Idol[] = [
   { id: 'yeonjun', name: 'Yeonjun', group: 'TXT', role: 'Rapper', mbti: 'ENFP', imageId: 'yeonjun-list', personality: 'Charismatic and playful, Yeonjun is a passionate performer and a fashion enthusiast. He is known for being a reliable older brother figure who is also a social butterfly.' },
   { id: 'hanni', name: 'Hanni', group: 'NewJeans', role: 'Vocalist', mbti: 'INFP', imageId: 'hanni-list', personality: 'Sweet and multilingual, Hanni has a bubbly and curious personality. She is creative, empathetic, and brings a bright, positive energy to her group.' },
   { id: 'mingyu', name: 'Mingyu', group: 'Seventeen', role: 'Visual', mbti: 'ENTJ', imageId: 'mingyu-list', personality: 'A "master of all trades," Mingyu is clumsy, optimistic, and very handy. He is an extroverted and caring person who loves cooking and taking care of his members.' },
+  { id: 'chaewon', name: 'Chaewon', group: 'LE SSERAFIM', role: 'Leader', mbti: 'ISTP', imageId: 'chaewon-list', personality: 'A charismatic and bold leader with a cool and confident image. She is adaptable, fearless, and known for her straightforward personality and strong performance skills.' },
+  { id: 'beomgyu', name: 'Beomgyu', group: 'TXT', role: 'Vocalist', mbti: 'INFJ', imageId: 'beomgyu-list', personality: 'A mischievous and energetic member with a thoughtful and quiet side. He is the mood maker of his group but also deeply empathetic and an attentive listener.' },
+  { id: 'haerin', name: 'Haerin', group: 'NewJeans', role: 'Vocalist', mbti: 'ISTP', imageId: 'haerin-list', personality: 'Known for her unique cat-like visuals and calm, introverted personality. She is observant, curious, and has a quirky charm that unfolds over time.' },
+  { id: 'soobin', name: 'Soobin', group: 'TXT', role: 'Leader', mbti: 'ISFJ', imageId: 'soobin-list', personality: 'A tall and caring leader with a shy and introverted nature. He is responsible, patient, and known for his love of bread and his endearing dimples.' },
 ];
 
 export const quizQuestions: QuizQuestion[] = [

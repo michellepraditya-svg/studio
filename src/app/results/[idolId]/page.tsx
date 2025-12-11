@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { PageWrapper } from '@/components/PageWrapper';
 import { getCompatibilityAnalysis } from './actions';
 import { CompatibilityAnalysisOutput } from '@/ai/flows/generate-compatibility-analysis';
-import { idols, placeholderImages, quizQuestions } from '@/lib/data';
+import { idols, placeholderImages } from '@/lib/data';
 import type { Idol } from '@/lib/data';
 import Image from 'next/image';
 import { ArrowLeft, Download, Heart, Share2, Zap, AlertTriangle, Sparkles, Loader2 } from 'lucide-react';
@@ -66,18 +66,13 @@ export default function ResultsPage() {
     }
 
     const answers = JSON.parse(answersStr);
-    const userPersonalitySummary = quizQuestions
-      .map(q => {
-        const answer = answers[q.key];
-        if (answer === undefined) return null;
-        if (q.type === 'slider') {
-          return `${q.question}: Leaning ${answer > 50 ? q.sliderLabels?.max : q.sliderLabels?.min} (${answer}/100)`;
-        }
-        const optionText = q.options?.find(o => o.value === answer)?.text;
-        return `${q.question}: ${optionText}`;
-      })
-      .filter(Boolean)
+    // Note: The original questions are not available here.
+    // We are just sending the raw answer keys and values.
+    // The AI will infer the meaning.
+    const userPersonalitySummary = Object.entries(answers)
+      .map(([key, value]) => `${key}: ${value}`)
       .join('. ');
+
 
     const runAnalysis = async () => {
       try {

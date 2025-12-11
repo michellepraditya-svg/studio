@@ -1,18 +1,29 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { useParams, useRouter } from 'next/navigation';
-import { idols, quizQuestions, placeholderImages } from '@/lib/data';
-import type { Idol } from '@/lib/data';
+import { idols, placeholderImages } from '@/lib/data';
+import type { Idol, QuizQuestion } from '@/lib/data';
 import { Progress } from '@/components/ui/progress';
 import { Button } from '@/components/ui/button';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Loader2 } from 'lucide-react';
 import { Label } from '@/components/ui/label';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Slider } from '@/components/ui/slider';
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 import { PageWrapper } from '@/components/PageWrapper';
+import { getQuizQuestions } from './actions';
+
+function QuizLoadingState() {
+  return (
+    <PageWrapper className="items-center justify-center text-center">
+      <Loader2 className="h-12 w-12 animate-spin text-primary mb-4" />
+      <h2 className="text-2xl font-bold font-headline mb-2">Creating your custom quiz...</h2>
+      <p className="text-muted-foreground">Tailoring questions just for you and your idol.</p>
+    </PageWrapper>
+  );
+}
 
 export default function QuizPage() {
   const router = useRouter();
@@ -20,6 +31,8 @@ export default function QuizPage() {
   const { idolId } = params;
 
   const [idol, setIdol] = useState<Idol | null>(null);
+  const [quizQuestions, setQuizQuestions] = useState<QuizQuestion[]>([]);
+  const [loadingQuestions, setLoadingQuestions] = useState(true);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, any>>({});
   
@@ -31,6 +44,31 @@ export default function QuizPage() {
       router.push('/test');
     }
   }, [idolId, router]);
+
+  const fetchQuestions = useCallback(async (selectedIdol: Idol) => {
+    setLoadingQuestions(true);
+    try {
+      const result = await getQuizQuestions({
+        idolName: selectedIdol.name,
+        idolGroup: selectedIdol.group,
+        idolPersonality: selectedIdol.personality,
+      });
+      if (result && result.questions) {
+        setQuizQuestions(result.questions);
+      }
+    } catch (error) {
+      console.error("Failed to fetch quiz questions", error);
+      // Fallback to static questions or show an error
+    } finally {
+      setLoadingQuestions(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (idol) {
+      fetchQuestions(idol);
+    }
+  }, [idol, fetchQuestions]);
 
   useEffect(() => {
     const savedAnswers = localStorage.getItem('quizAnswers');
@@ -61,12 +99,17 @@ export default function QuizPage() {
     }
   };
 
+  if (!idol || loadingQuestions) {
+    return <QuizLoadingState />;
+  }
+  
   const currentQuestion = quizQuestions[currentQuestionIndex];
   const progress = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
   const idolImage = placeholderImages.find(p => p.id === idol?.imageId);
 
-  if (!idol) {
-    return <PageWrapper className="items-center justify-center"><p>Loading...</p></PageWrapper>;
+  if (!currentQuestion) {
+      // Could show an error state here
+      return <QuizLoadingState />;
   }
 
   return (
