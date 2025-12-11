@@ -3,7 +3,7 @@
     {
       "id": "welcome-hero",
       "description": "Abstract silhouette of a k-pop idol on stage with purple stage lighting",
-      "imageUrl": "https://images.unsplash.com/photo-1646554623898-db678ceff98e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrcG9wJTIwc2lsaG91ZXR0ZXxlbnwwfHx8fDE3NjU0MjkyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=2940&auto=format&fit=crop",
       "imageHint": "kpop silhouette"
     },
     {
@@ -26,92 +26,92 @@
     },
     {
       "id": "jungkook-trending",
-      "description": "A portrait of a handsome young Korean man with stylish hair.",
-      "imageUrl": "https://images.unsplash.com/photo-1638868999941-8e163c467246?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Jungkook portrait"
+      "description": "Portrait of Jungkook from BTS",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/jungkook.jpeg",
+      "imageHint": "Jungkook BTS"
     },
     {
       "id": "lisa-trending",
-      "description": "A portrait of a beautiful young Thai woman with bangs and a confident look.",
-      "imageUrl": "https://images.unsplash.com/photo-1620772491221-33465115d862?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Lisa portrait"
+      "description": "Portrait of Lisa from BLACKPINK",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/lisa.jpeg",
+      "imageHint": "Lisa BLACKPINK"
     },
     {
       "id": "v-trending",
-      "description": "A portrait of a stylish Korean man with a creative and artistic vibe.",
-      "imageUrl": "https://images.unsplash.com/photo-1658887240632-34c466453655?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "V portrait"
+      "description": "Portrait of V from BTS",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/v_bts.jpeg",
+      "imageHint": "V BTS"
     },
     {
       "id": "jennie-trending",
-      "description": "A portrait of a chic and confident Korean woman with a fashionable look.",
-      "imageUrl": "https://images.unsplash.com/photo-1617150953900-5695a4391a6e?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Jennie portrait"
+      "description": "Portrait of Jennie from BLACKPINK",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/jennie.jpeg",
+      "imageHint": "Jennie BLACKPINK"
     },
     {
       "id": "kai-trending",
-      "description": "A portrait of a powerful and charismatic Korean male dancer.",
-      "imageUrl": "https://images.unsplash.com/photo-1601614280595-a35b80155b93?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Kai portrait"
+      "description": "Portrait of Kai from EXO",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/kai_exo.jpeg",
+      "imageHint": "Kai EXO"
     },
     {
       "id": "karina-list",
-      "description": "A portrait of a Korean woman with a sharp and cool beauty.",
-      "imageUrl": "https://images.unsplash.com/photo-1664871578968-3e583733a4f8?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Karina from aespa",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/karina_aespa.jpeg",
       "imageHint": "Karina aespa"
     },
     {
       "id": "felix-list",
-      "description": "A portrait of a young Australian-Korean man with a friendly and bright smile.",
-      "imageUrl": "https://images.unsplash.com/photo-1595935639103-316acc98f060?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Felix from Stray Kids",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/felix_stray_kids.jpeg",
       "imageHint": "Felix StrayKids"
     },
     {
       "id": "wonyoung-list",
-      "description": "A portrait of a tall, elegant Korean idol with a princess-like aura.",
-      "imageUrl": "https://images.unsplash.com/photo-1678864387829-dd99d5848834?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Wonyoung from IVE",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/wonyoung_ive.jpeg",
       "imageHint": "Wonyoung IVE"
     },
     {
       "id": "yeonjun-list",
-      "description": "A portrait of a charismatic and playful male idol with a passion for fashion.",
-      "imageUrl": "https://images.unsplash.com/photo-1628191060376-58693c00cc57?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Yeonjun from TXT",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/yeonjun_txt.jpeg",
       "imageHint": "Yeonjun TXT"
     },
     {
       "id": "hanni-list",
-      "description": "A portrait of a sweet Vietnamese-Australian idol with a bubbly personality.",
-      "imageUrl": "https://images.unsplash.com/photo-1682002315486-21f4a4eb18d3?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Hanni from NewJeans",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/hanni_newjeans.jpeg",
       "imageHint": "Hanni NewJeans"
     },
     {
       "id": "mingyu-list",
-      "description": "A portrait of a tall, handsome, and handy male idol with a clumsy charm.",
-      "imageUrl": "https://images.unsplash.com/photo-1607957145373-311f93feb332?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Mingyu from Seventeen",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/mingyu_seventeen.jpeg",
       "imageHint": "Mingyu Seventeen"
     },
     {
       "id": "chaewon-list",
-      "description": "A portrait of a bold and charismatic female leader with a cool image.",
-      "imageUrl": "https://images.unsplash.com/photo-1647891942339-3c0516c3103c?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Chaewon from LE SSERAFIM",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/chaewon_le_sserafim.jpeg",
       "imageHint": "Chaewon SSERAFIM"
     },
     {
       "id": "beomgyu-list",
-      "description": "A portrait of a mischievous yet thoughtful male idol, known as a mood maker.",
-      "imageUrl": "https://images.unsplash.com/photo-1632765807154-93444adea8d2?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Beomgyu from TXT",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/beomgyu_txt.jpeg",
       "imageHint": "Beomgyu TXT"
     },
     {
       "id": "haerin-list",
-      "description": "A portrait of a female idol with unique, cat-like visuals and a calm demeanor.",
-      "imageUrl": "https://images.unsplash.com/photo-1678729573882-3a3e50b15b5b?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Haerin from NewJeans",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/haerin_newjeans.jpeg",
       "imageHint": "Haerin NewJeans"
     },
     {
       "id": "soobin-list",
-      "description": "A portrait of a tall, caring male leader with a shy and introverted nature.",
-      "imageUrl": "https://images.unsplash.com/photo-1618283375323-8687a3a9544d?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "description": "Portrait of Soobin from TXT",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/soobin_txt.jpeg",
       "imageHint": "Soobin TXT"
     },
     {
@@ -123,7 +123,7 @@
     {
       "id": "idol-avatar-results",
       "description": "Idol profile photo showing a young man",
-      "imageUrl": "https://images.unsplash.com/photo-1763906802584-d3bc86db259c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxKdW5na29vayUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTQyOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/context-images.googleusercontent.com/public/jungkook.jpeg",
       "imageHint": "Jungkook portrait"
     }
   ]
