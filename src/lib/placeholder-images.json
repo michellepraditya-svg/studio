@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "welcome-hero",
+      "description": "Abstract silhouette of a k-pop idol on stage with purple stage lighting",
+      "imageUrl": "https://images.unsplash.com/photo-1646554623898-db678ceff98e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxrcG9wJTIwc2lsaG91ZXR0ZXxlbnwwfHx8fDE3NjU0MjkyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kpop silhouette"
+    },
+    {
+      "id": "avatar1",
+      "description": "Portrait of a young woman smiling",
+      "imageUrl": "https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1NDAxMzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "avatar2",
+      "description": "Portrait of a young man with stylish hair",
+      "imageUrl": "https://images.unsplash.com/photo-1619947665097-2e311974c8e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBzdHlsaXNofGVufDB8fHx8MTc2NTQxODk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man stylish"
+    },
+    {
+      "id": "avatar3",
+      "description": "Portrait of a cheerful person",
+      "imageUrl": "https://images.unsplash.com/photo-1644389984887-3966ead1fea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBjaGVlcmZ1bHxlbnwwfHx8fDE3NjU0MjgzMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person cheerful"
+    },
+    {
+      "id": "jungkook-trending",
+      "description": "Close up portrait of Jungkook in dramatic lighting",
+      "imageUrl": "https://images.unsplash.com/photo-1675388545634-83d816322c83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxKdW5na29vayUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTQyOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Jungkook portrait"
+    },
+    {
+      "id": "lisa-trending",
+      "description": "Portrait of a female K-pop idol with blonde hair",
+      "imageUrl": "https://images.unsplash.com/photo-1739162663907-e71e988e2e91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxMaXNhJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY1NDI5MjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Lisa portrait"
+    },
+    {
+      "id": "v-trending",
+      "description": "Portrait of a male K-pop idol looking serious",
+      "imageUrl": "https://images.unsplash.com/photo-1655500817791-a18d9e4ef837?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxWJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY1NDI5MjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "V portrait"
+    },
+    {
+      "id": "jennie-trending",
+      "description": "Portrait of a female idol with stylish makeup",
+      "imageUrl": "https://images.unsplash.com/photo-1618622127587-3261f2b2f553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxKZW5uaWUlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU0MjkyMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Jennie portrait"
+    },
+    {
+      "id": "kai-trending",
+      "description": "Portrait of a male idol smiling",
+      "imageUrl": "https://images.unsplash.com/photo-1748200100199-fed2be4c31eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxLYWklMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjU0MjkyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Kai portrait"
+    },
+    {
+      "id": "karina-list",
+      "description": "Portrait of Karina from aespa",
+      "imageUrl": "https://images.unsplash.com/photo-1645349286356-52b1ed83376a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxLYXJpbmElMjBhZXNwYXxlbnwwfHx8fDE3NjU0MjkyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Karina aespa"
+    },
+    {
+      "id": "felix-list",
+      "description": "Portrait of Felix from Stray Kids",
+      "imageUrl": "https://picsum.photos/seed/felix-list/112/112",
+      "imageHint": "Felix StrayKids"
+    },
+    {
+      "id": "wonyoung-list",
+      "description": "Portrait of Wonyoung from IVE",
+      "imageUrl": "https://images.unsplash.com/photo-1646843671340-7e8acfcec18f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxXb255b3VuZyUyMElWRXxlbnwwfHx8fDE3NjU0MjkyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Wonyoung IVE"
+    },
+    {
+      "id": "yeonjun-list",
+      "description": "Portrait of Yeonjun from TXT",
+      "imageUrl": "https://images.unsplash.com/photo-1658913005434-837a0c771f1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxZZW9uanVuJTIwVFhUfGVufDB8fHx8MTc2NTQyOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Yeonjun TXT"
+    },
+    {
+      "id": "hanni-list",
+      "description": "Portrait of Hanni from NewJeans",
+      "imageUrl": "https://images.unsplash.com/photo-1732550216149-41c470c95e53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxIYW5uaSUyME5ld0plYW5zfGVufDB8fHx8MTc2NTQyOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Hanni NewJeans"
+    },
+    {
+      "id": "mingyu-list",
+      "description": "Portrait of Mingyu from Seventeen",
+      "imageUrl": "https://images.unsplash.com/photo-1649660289281-b6da5dacc12c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxNaW5neXUlMjBTZXZlbnRlZW58ZW58MHx8fHwxNzY1NDI5MjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Mingyu Seventeen"
+    },
+    {
+      "id": "user-avatar-results",
+      "description": "User profile photo showing a young woman",
+      "imageUrl": "https://images.unsplash.com/photo-1664634178711-79e1c44c36c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1c2VyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY1NDI5MjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user portrait"
+    },
+    {
+      "id": "idol-avatar-results",
+      "description": "Idol profile photo showing a young man",
+      "imageUrl": "https://images.unsplash.com/photo-1763906802584-d3bc86db259c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxKdW5na29vayUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTQyOTIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Jungkook portrait"
+    }
+  ]
 }
