@@ -15,9 +15,8 @@ export default function ProfilePage() {
           <div className="w-24 h-24 rounded-full bg-muted flex items-center justify-center">
             <User className="w-12 h-12 text-muted-foreground" />
           </div>
-          <h3 className="font-headline text-xl font-bold mt-2">Guest User</h3>
-          <p className="text-muted-foreground text-sm">Create an account to save your progress.</p>
-          <Button className="mt-2">Sign Up</Button>
+          <h3 className="font-headline text-xl font-bold mt-2">K-Pop Fan</h3>
+          <p className="text-muted-foreground text-sm">Your profile is ready!</p>
         </div>
 
         <div className="bg-card rounded-xl">
